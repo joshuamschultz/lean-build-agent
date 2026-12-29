@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/header.svg" alt="simple-agent" width="100%">
+  <img src="assets/header.svg" alt="lean-build-agent" width="100%">
 </p>
 
-# simple-agent
+# lean-build-agent
 
 A proof of concept for two ideas:
 
@@ -18,8 +18,8 @@ definition is one JSON snapshot that it can edit while it works.
 Requires Python 3.11+.
 
 ```bash
-git clone https://github.com/joshuamschultz/simple-agent
-cd simple-agent
+git clone https://github.com/joshuamschultz/lean-build-agent
+cd lean-build-agent
 ./setup.sh
 ```
 
