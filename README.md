@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/header.svg" alt="lean-build-agent" width="100%">
+  <img src="assets/header.svg" alt="Lean Build Agent" width="100%">
 </p>
 
-# lean-build-agent
+# Lean Build Agent
 
 A proof of concept for two ideas:
 
